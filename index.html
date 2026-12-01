@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Informacje o wewnętrznej aplikacji SELLERO Manager i jej integracji z Allegro Sandbox.">
+  <link rel="icon" href="data:,">
+  <title>SELLERO Manager · Informacje o aplikacji</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #101e36;
+      --ink: #17263f;
+      --gold: #f0c971;
+      --muted: #4b5a70;
+      --line: #d7dce5;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #f4f6fa; font-family: system-ui, sans-serif; line-height: 1.65; }
+    .wrap { width: min(100% - 2.5rem, 62rem); margin-inline: auto; }
+    .hero { border-bottom: .3rem solid var(--gold); background: var(--navy); color: white; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem; padding-block: 1.5rem; border-bottom: 1px solid #53617a; }
+    header span { color: var(--gold); font-weight: 760; letter-spacing: .12em; }
+    header a { color: white; }
+    .intro { padding-block: clamp(2.5rem, 7vw, 5.25rem); }
+    h1 { margin: 0; font: 600 clamp(2.8rem, 8vw, 5.5rem)/1.04 Georgia, serif; letter-spacing: -.05em; }
+    .intro p { max-width: 39rem; margin-bottom: 0; font-size: clamp(1.05rem, 2.8vw, 1.3rem); color: #e0e6f0; }
+    .details { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(1.25rem, 5vw, 3.5rem); padding-block: 2.75rem; }
+    h2 { margin: 0 0 .75rem; font-size: 1.375rem; line-height: 1.25; }
+    p { margin: 0 0 1rem; }
+    ul { padding-inline-start: 1.3rem; margin: 0; }
+    li::marker { color: #86601d; }
+    .identity { padding: 1.5rem; align-self: start; border: 1px solid var(--line); border-top: .2rem solid #b98a35; border-radius: .25rem; background: white; }
+    dl { margin: 0; }
+    dt { color: var(--muted); font-size: .9rem; }
+    dd { margin: 0 0 .9rem; font-weight: 650; }
+    dd:last-child { margin-bottom: 0; }
+    .contact { padding-block: 1.5rem 2.75rem; border-top: 1px solid var(--line); }
+    a { color: #19427d; text-underline-offset: .2em; }
+    a:focus-visible { outline: .18rem solid #a56d13; outline-offset: .25rem; }
+    @media (max-width: 42rem) {
+      .details { grid-template-columns: 1fr; }
+      .wrap { width: calc(100% - 2rem); }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <header class="wrap">
+      <span>SELLERO</span>
+      <a href="#kontakt">Kontakt</a>
+    </header>
+    <div class="intro wrap">
+      <h1>SELLERO Manager</h1>
+      <p>Wewnętrzna aplikacja firmy SELLERO do zarządzania katalogiem, cenami i dostępnością produktów oraz testowania integracji z Allegro.</p>
+    </div>
+  </div>
+  <main class="wrap">
+    <div class="details">
+      <section aria-labelledby="usage">
+        <h2>Do czego służy aplikacja</h2>
+        <p>SELLERO Manager porządkuje dane od dostawców i pomaga przygotować ofertę sprzedaży. Integracja komunikuje się z oficjalnym REST API w środowisku testowym Allegro Sandbox.</p>
+        <ul>
+          <li>Pobieranie i dopasowywanie ofert testowych do katalogu.</li>
+          <li>Przygotowywanie szkiców oraz zmian cen i stanów magazynowych.</li>
+          <li>Podgląd i ręczne zatwierdzanie wysyłki zmian do Sandboxa.</li>
+        </ul>
+      </section>
+      <section class="identity" aria-labelledby="identity">
+        <h2>Informacje o integracji</h2>
+        <dl>
+          <dt>Nazwa aplikacji Allegro</dt>
+          <dd>SELLERO Manager TEST</dd>
+          <dt>Środowisko</dt>
+          <dd>Allegro Sandbox</dd>
+          <dt>Operator</dt>
+          <dd>Firma Handlowa SELLERO</dd>
+        </dl>
+      </section>
+    </div>
+    <section class="contact" id="kontakt" aria-labelledby="contact-title">
+      <h2 id="contact-title">Kontakt w sprawie integracji</h2>
+      <p>W zgłoszeniu podaj nazwę aplikacji <strong>SELLERO Manager TEST</strong>.</p>
+      <a href="https://www.sellero.pl/contact">Formularz kontaktowy SELLERO</a>
+    </section>
+  </main>
+</body>
+</html>
